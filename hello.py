@@ -1,1 +1,1 @@
-print("My Day -1 git completed")
+print("Hello, Github")
